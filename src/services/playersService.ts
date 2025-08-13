@@ -8,6 +8,7 @@ import { ok, created, noContent, badRequest } from '../utils/httpHelper';
 
 export const getPlayerService = async():Promise<HttpResponse> => {
     const data = await PlayerRepository. findAllPlayers();
+    console.log("Fetched players:", data);
     let response: HttpResponse;
 
     if(data) {

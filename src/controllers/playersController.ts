@@ -26,6 +26,9 @@ export const postPlayer = async(req:Request, res:Response) => {
     }
      return res.status(httpResponse.statusCode).json(httpResponse.body);
      };
+console.log("GET /api/players route hit");
+
+
     
 
 export const deletePlayer = async (req:Request, res:Response) => {
